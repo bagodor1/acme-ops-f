@@ -14,4 +14,4 @@
 ## First 30 Days
 - Schedule check-ins with manager.
 - Review role goals and success metrics.
-- Capture early feedback and questions.
+- Capture early feedback and questions!
