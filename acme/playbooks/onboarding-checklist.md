@@ -9,6 +9,7 @@
 - Provide workspace tour and introductions.
 - Review key policies and procedures.
 - Assign a buddy and set expectations.
+- Write a summary
 
 ## First 30 Days
 - Schedule check-ins with manager.
